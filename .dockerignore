@@ -1,0 +1,14 @@
+**
+!app/
+!app/**
+!public/
+!public/**
+!*.mjs
+!next.config.ts
+!tsconfig.json
+!package*.json
+!requirements.txt
+!engine.py
+!Dockerfile
+*_test.mjs
+!maintenance.mjs

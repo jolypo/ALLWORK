@@ -1,0 +1,39 @@
+{
+  "name": "qr-documents-v10",
+  "version": "10.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server.mjs --dev",
+    "build": "next build --webpack",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "lint": "eslint",
+    "test": "node cloud_storage_test.mjs && node state_test.mjs",
+    "cloud:check": "node --env-file-if-exists=.env check_cloud.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.8.0",
+    "fflate": "^0.8.4",
+    "iron-session": "^9.1.1",
+    "lucide-react": "^0.562.0",
+    "next": "^16.5.3",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.1",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "prettier": "^3.10.3",
+    "pngjs": "^7.0.0",
+    "jsqr": "^1.4.0",
+    "@types/qrcode": "^1.5.6"
+  }
+}
