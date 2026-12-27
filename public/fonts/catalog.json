@@ -1,0 +1,192 @@
+[
+  {
+    "name": "Cairo",
+    "key": "cairo",
+    "bold": true
+  },
+  {
+    "name": "Tajawal",
+    "key": "tajawal",
+    "bold": true
+  },
+  {
+    "name": "Amiri",
+    "key": "amiri",
+    "bold": true
+  },
+  {
+    "name": "Almarai",
+    "key": "almarai",
+    "bold": true
+  },
+  {
+    "name": "Changa",
+    "key": "changa",
+    "bold": true
+  },
+  {
+    "name": "El Messiri",
+    "key": "elmessiri",
+    "bold": true
+  },
+  {
+    "name": "IBM Plex Sans Arabic",
+    "key": "ibmplexsansarabic",
+    "bold": true
+  },
+  {
+    "name": "Readex Pro",
+    "key": "readexpro",
+    "bold": true
+  },
+  {
+    "name": "Vazirmatn",
+    "key": "vazirmatn",
+    "bold": true
+  },
+  {
+    "name": "Noto Naskh Arabic",
+    "key": "notonaskharabic",
+    "bold": true
+  },
+  {
+    "name": "Noto Kufi Arabic",
+    "key": "notokufiarabic",
+    "bold": true
+  },
+  {
+    "name": "Noto Sans Arabic",
+    "key": "notosansarabic",
+    "bold": true
+  },
+  {
+    "name": "Scheherazade New",
+    "key": "scheherazadenew",
+    "bold": true
+  },
+  {
+    "name": "Markazi Text",
+    "key": "markazitext",
+    "bold": true
+  },
+  {
+    "name": "Mada",
+    "key": "mada",
+    "bold": true
+  },
+  {
+    "name": "Alexandria",
+    "key": "alexandria",
+    "bold": true
+  },
+  {
+    "name": "Kufam",
+    "key": "kufam",
+    "bold": true
+  },
+  {
+    "name": "Reem Kufi",
+    "key": "reemkufi",
+    "bold": true
+  },
+  {
+    "name": "Lemonada",
+    "key": "lemonada",
+    "bold": true
+  },
+  {
+    "name": "Harmattan",
+    "key": "harmattan",
+    "bold": true
+  },
+  {
+    "name": "Lateef",
+    "key": "lateef",
+    "bold": true
+  },
+  {
+    "name": "Aref Ruqaa",
+    "key": "arefruqaa",
+    "bold": true
+  },
+  {
+    "name": "Mirza",
+    "key": "mirza",
+    "bold": true
+  },
+  {
+    "name": "Lalezar",
+    "key": "lalezar",
+    "bold": false
+  },
+  {
+    "name": "Rakkas",
+    "key": "rakkas",
+    "bold": false
+  },
+  {
+    "name": "Roboto",
+    "key": "roboto",
+    "bold": true
+  },
+  {
+    "name": "Open Sans",
+    "key": "opensans",
+    "bold": true
+  },
+  {
+    "name": "Lato",
+    "key": "lato",
+    "bold": true
+  },
+  {
+    "name": "Montserrat",
+    "key": "montserrat",
+    "bold": true
+  },
+  {
+    "name": "Merriweather",
+    "key": "merriweather",
+    "bold": true
+  },
+  {
+    "name": "Poppins",
+    "key": "poppins",
+    "bold": true
+  },
+  {
+    "name": "Inter",
+    "key": "inter",
+    "bold": true
+  },
+  {
+    "name": "Source Serif 4",
+    "key": "sourceserif4",
+    "bold": true
+  },
+  {
+    "name": "Source Sans 3",
+    "key": "sourcesans3",
+    "bold": true
+  },
+  {
+    "name": "Fira Sans",
+    "key": "firasans",
+    "bold": true
+  },
+  {
+    "name": "Carlito",
+    "key": "carlito",
+    "bold": true
+  },
+  {
+    "name": "Arimo",
+    "key": "arimo",
+    "bold": true
+  },
+  {
+    "name": "Cousine",
+    "key": "cousine",
+    "bold": true
+  }
+]

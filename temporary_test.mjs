@@ -1,0 +1,16 @@
+import { register, temporary, copyInput, release } from "./temporary.mjs";
+import fs from "node:fs/promises";
+import assert from "node:assert/strict";
+const path = await fs.mkdtemp("/tmp/temporary-test-");
+await fs.writeFile(path + "/source", "sample");
+const id = register("alice", "a.docx", 6, path);
+assert.equal(temporary(id, "bob"), undefined);
+await assert.rejects(copyInput(id, "bob", path + "/copy"), /expiredInput/);
+await release(id, "bob");
+assert.equal(temporary(id, "alice").bytes, 6);
+await copyInput(id, "alice", path + "/copy");
+assert.equal(await fs.readFile(path + "/copy", "utf8"), "sample");
+await release(id, "alice");
+assert.equal(temporary(id, "alice"), undefined);
+await assert.rejects(fs.access(path));
+console.log("PASS temporary ownership and cleanup");

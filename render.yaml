@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: qr-documents-v10
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    numInstances: 1
+    healthCheckPath: /healthz
+    envVars:
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATA_ENCRYPTION_KEY
+        sync: false
+      - key: INITIAL_ADMIN_USERNAME
+        value: admin
+      - key: INITIAL_ADMIN_PASSWORD
+        sync: false
+      - key: INITIAL_USER1_USERNAME
+        value: user1
+      - key: INITIAL_USER1_PASSWORD
+        sync: false
+      - key: INITIAL_USER2_USERNAME
+        value: user2
+      - key: INITIAL_USER2_PASSWORD
+        sync: false
